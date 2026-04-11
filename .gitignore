@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+results/*
+!results/.gitkeep
+#to ensure that results folder exists even if we clone repo and it is empty
